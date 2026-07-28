@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Delete Your StrideSense Account</title>
+
+  <meta
+    name="description"
+    content="Instructions for permanently deleting your StrideSense account and associated data."
+  >
+
+  <style>
+    :root {
+      --background: #080b14;
+      --card: #111827;
+      --card-light: #182235;
+      --text: #f8fafc;
+      --muted: #aab3c5;
+      --green: #c7ff38;
+      --cyan: #25dff5;
+      --red: #ff5f70;
+      --border: rgba(255, 255, 255, 0.10);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at top left, rgba(37, 223, 245, 0.12), transparent 35%),
+        radial-gradient(circle at top right, rgba(199, 255, 56, 0.10), transparent 30%),
+        var(--background);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
+    }
+
+    .container {
+      width: min(900px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 50px 0;
+    }
+
+    .hero {
+      padding: 48px;
+      background: linear-gradient(
+        135deg,
+        rgba(37, 223, 245, 0.12),
+        rgba(199, 255, 56, 0.08)
+      );
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.35);
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--green);
+      font-size: 15px;
+      font-weight: bold;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 18px 0 14px;
+      font-size: clamp(36px, 7vw, 64px);
+      line-height: 1.08;
+    }
+
+    h2 {
+      margin-top: 0;
+      color: var(--green);
+      font-size: 27px;
+    }
+
+    h3 {
+      color: var(--cyan);
+    }
+
+    p {
+      color: var(--muted);
+    }
+
+    .important {
+      color: var(--text);
+      font-size: 18px;
+    }
+
+    .card {
+      margin-top: 24px;
+      padding: 32px;
+      background: rgba(17, 24, 39, 0.94);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+    }
+
+    .warning {
+      border-left: 5px solid var(--red);
+    }
+
+    .steps {
+      padding-left: 0;
+      list-style: none;
+      counter-reset: deletion-step;
+    }
+
+    .steps li {
+      position: relative;
+      margin: 18px 0;
+      padding: 18px 18px 18px 64px;
+      background: var(--card-light);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      color: var(--muted);
+      counter-increment: deletion-step;
+    }
+
+    .steps li::before {
+      content: counter(deletion-step);
+      position: absolute;
+      left: 18px;
+      top: 17px;
+      width: 30px;
+      height: 30px;
+      display: grid;
+      place-items: center;
+      background: var(--green);
+      color: #07100a;
+      border-radius: 50%;
+      font-weight: bold;
+    }
+
+    ul {
+      color: var(--muted);
+    }
+
+    li {
+      margin: 10px 0;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 14px;
+      padding: 15px 22px;
+      background: var(--green);
+      color: #07100a;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 12px;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+      opacity: 0.92;
+    }
+
+    .secondary-button {
+      background: transparent;
+      color: var(--cyan);
+      border: 1px solid var(--cyan);
+      margin-left: 10px;
+    }
+
+    .email {
+      color: var(--cyan);
+      word-break: break-word;
+    }
+
+    .notice {
+      padding: 18px;
+      background: rgba(255, 95, 112, 0.08);
+      border: 1px solid rgba(255, 95, 112, 0.35);
+      border-radius: 14px;
+      color: #ffd5da;
+    }
+
+    footer {
+      padding: 38px 10px 10px;
+      text-align: center;
+      color: #7f899c;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        width: min(100% - 20px, 900px);
+        padding: 20px 0;
+      }
+
+      .hero,
+      .card {
+        padding: 24px;
+      }
+
+      .secondary-button {
+        display: block;
+        width: fit-content;
+        margin-left: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container" id="delete-account">
+
+    <section class="hero">
+      <div class="brand">StrideSense Account Support</div>
+
+      <h1>Delete Your StrideSense Account</h1>
+
+      <p class="important">
+        This page explains how to permanently delete your StrideSense account
+        and the cloud data associated with it.
+      </p>
+
+      <p>
+        You can delete your account immediately from inside the StrideSense
+        application. If you no longer have access to the app, you can submit
+        an account-deletion request by email.
+      </p>
+
+      <a class="button" href="#delete-in-app">
+        Delete through the app
+      </a>
+
+      <a
+        class="button secondary-button"
+        href="#email-request"
+      >
+        Request deletion by email
+      </a>
+    </section>
+
+    <section class="card warning">
+      <h2>Important</h2>
+
+      <div class="notice">
+        Account deletion is permanent. After deletion is completed, your
+        StrideSense account and associated cloud data cannot be recovered.
+      </div>
+    </section>
+
+    <section class="card" id="delete-in-app">
+      <h2>Option 1: Delete your account inside StrideSense</h2>
+
+      <p>
+        If you can still access the StrideSense application, use the built-in
+        account-deletion feature:
+      </p>
+
+      <ol class="steps">
+        <li>Open the StrideSense application.</li>
+        <li>Sign in to the Google account you want to delete.</li>
+        <li>Open the <strong>Settings</strong> page.</li>
+        <li>Go to the account-management section.</li>
+        <li>Select <strong>Delete Account</strong>.</li>
+        <li>Read the confirmation message carefully.</li>
+        <li>Confirm permanent account deletion.</li>
+      </ol>
+
+      <p>
+        After successful deletion, the app removes the Firebase Authentication
+        account and its associated StrideSense cloud records. The application
+        then returns to its initial onboarding state.
+      </p>
+    </section>
+
+    <section class="card" id="email-request">
+      <h2>Option 2: Request deletion without the app</h2>
+
+      <p>
+        If you have uninstalled StrideSense, lost access to the app, or cannot
+        use the in-app deletion feature, send an account-deletion request to:
+      </p>
+
+      <p>
+        <a
+          class="email"
+          href="mailto:stridesense.support@gmail.com?subject=StrideSense%20Account%20Deletion%20Request&body=Hello%20StrideSense%20Support%2C%0A%0AI%20would%20like%20to%20permanently%20delete%20my%20StrideSense%20account%20and%20associated%20data.%0A%0AGoogle%20account%20email%3A%20%0AReason%20(optional)%3A%20%0A%0AThank%20you."
+        >
+          stridesense.support@gmail.com
+        </a>
+      </p>
+
+      <a
+        class="button"
+        href="mailto:stridesense.support@gmail.com?subject=StrideSense%20Account%20Deletion%20Request&body=Hello%20StrideSense%20Support%2C%0A%0AI%20would%20like%20to%20permanently%20delete%20my%20StrideSense%20account%20and%20associated%20data.%0A%0AGoogle%20account%20email%3A%20%0AReason%20(optional)%3A%20%0A%0AThank%20you."
+      >
+        Send deletion request
+      </a>
+
+      <h3>Information to include</h3>
+
+      <ul>
+        <li>
+          The Google email address connected to your StrideSense account.
+        </li>
+        <li>
+          A clear statement that you want your account and associated data
+          permanently deleted.
+        </li>
+        <li>
+          Your reason for deletion, if you wish to provide one. This is
+          optional.
+        </li>
+      </ul>
+
+      <p>
+        For security, send the request from the same Google email address used
+        with StrideSense whenever possible. Additional verification may be
+        requested to prevent unauthorized deletion.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Data deleted with your account</h2>
+
+      <p>
+        When your verified StrideSense account is deleted, the following
+        account-associated cloud data is scheduled for permanent removal:
+      </p>
+
+      <ul>
+        <li>Your Firebase Authentication account</li>
+        <li>Your StrideSense profile information</li>
+        <li>Your age, gender, height, weight, and fitness goals</li>
+        <li>Your synchronized daily step records</li>
+        <li>Your distance, calorie, and active-minute statistics</li>
+        <li>Your streak and fitness-progress information</li>
+        <li>Your AI Coach usage information</li>
+        <li>Your AI-response feedback and reports</li>
+        <li>Other cloud records associated with your StrideSense user ID</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Data stored locally on your device</h2>
+
+      <p>
+        StrideSense may store fitness information locally on your device to
+        support offline functionality and step tracking.
+      </p>
+
+      <p>
+        Local application data can be removed by using the in-app account
+        deletion feature, clearing StrideSense storage through Android
+        settings, or uninstalling the application.
+      </p>
+
+      <p>
+        StrideSense cannot remotely erase files that remain only on a device
+        that is no longer connected to the service.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Processing time</h2>
+
+      <p>
+        In-app account deletion is normally processed immediately after
+        authentication and confirmation.
+      </p>
+
+      <p>
+        Email requests will be reviewed and processed after account ownership
+        is verified. Please allow up to 30 days for an emailed deletion request
+        to be completed.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Can deleted data be recovered?</h2>
+
+      <p>
+        No. Once account deletion has been completed, the deleted account and
+        associated StrideSense cloud data cannot be restored.
+      </p>
+
+      <p>
+        If you later sign in again with the same Google account, StrideSense
+        may treat it as a new account without the previously deleted history.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Contact StrideSense</h2>
+
+      <p>
+        If you have questions about account deletion, privacy, or your
+        StrideSense data, contact:
+      </p>
+
+      <p>
+        <strong>Developer:</strong> Siddarth Syal<br>
+        <strong>Application:</strong> StrideSense<br>
+        <strong>Email:</strong>
+        <a class="email" href="mailto:stridesense.support@gmail.com">
+          stridesense.support@gmail.com
+        </a>
+      </p>
+    </section>
+
+    <footer>
+      <p>
+        StrideSense Account Deletion Page
+      </p>
+
+      <p>
+        Last updated: July 2026
+      </p>
+
+      <p>
+        © 2026 StrideSense. All rights reserved.
+      </p>
+    </footer>
+
+  </main>
+</body>
+</html>
