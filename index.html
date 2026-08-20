@@ -53,8 +53,8 @@
     <h1>StrideSense Privacy Policy</h1>
 
     <p class="updated">
-      <strong>Effective date:</strong> July 2026<br>
-      <strong>Last updated:</strong> July 2026
+      <strong>Effective date:</strong> August 20, 2026<br>
+      <strong>Last updated:</strong> August 20, 2026
     </p>
 
     <p>
@@ -114,6 +114,48 @@
       information through the AI Coach.
     </p>
 
+    <h3>Live Walk location information</h3>
+
+    <p>
+      StrideSense requests precise foreground location only after you manually
+      press Start Walk. During an active Live Walk, Android uses a visible
+      location foreground-service notification so the walk can continue when
+      the screen is locked or the app is not visible. Pressing Stop Walk ends
+      location tracking immediately.
+    </p>
+
+    <p>
+      Latitude, longitude, and route points are processed only in memory to
+      calculate current speed, distance, accuracy, and the temporary route.
+      StrideSense does not persist or upload exact coordinates or route points.
+      Route points are cleared when the walk stops or the active account
+      changes. Saved local walk summaries contain only start and end time,
+      valid tracked duration, GPS distance, average speed, walk steps, and any
+      optional name or notes you enter.
+    </p>
+
+    <h3>Leaderboard information</h3>
+
+    <p>
+      If you opt in to the leaderboard, your display name, optional Google
+      profile photo, weekly step total, week identifier, and account user ID
+      are stored in Cloud Firestore and displayed to other signed-in users.
+      Email address, exact location, route points, height, weight, age, and AI
+      Coach messages are not included in leaderboard records.
+    </p>
+
+    <h3>Advertising information</h3>
+
+    <p>
+      The free version uses Google AdMob. Subject to your region and consent
+      choices, Google may process advertising identifiers, approximate
+      location inferred by its services, device information, app interactions,
+      ad views or clicks, consent choices, and diagnostics to provide, measure,
+      prevent fraud in, and improve advertising. StrideSense does not send
+      step totals, fitness-profile information, AI Coach messages, precise Live
+      Walk location, or route points to AdMob.
+    </p>
+
     <h3>Device and technical information</h3>
 
     <p>
@@ -121,6 +163,8 @@
       needed to operate and secure the app. This may include device type,
       operating-system version, app version, authentication events,
       diagnostic information, network information, and service logs.
+      The device's timezone identifier is sent to the StrideSense backend so
+      daily AI Coach usage limits reset at the user's local calendar day.
     </p>
 
     <h3>Physical-activity permission</h3>
@@ -149,6 +193,7 @@
       <li>Provide AI-powered fitness insights when requested</li>
       <li>Maintain streaks, progress summaries, and app functionality</li>
       <li>Diagnose technical problems and improve reliability</li>
+      <li>Display advertising and manage regional advertising consent</li>
       <li>Protect the app, its users, and our services from misuse</li>
       <li>Comply with applicable legal obligations</li>
     </ul>
@@ -179,6 +224,7 @@
       <li>Cloud Firestore, for cloud data storage and synchronization</li>
       <li>Google Cloud services, for secure backend functionality</li>
       <li>Google Gemini, for AI Coach response generation</li>
+      <li>Google AdMob and the Google Mobile Ads SDK, for advertising</li>
     </ul>
 
     <p>
@@ -236,6 +282,15 @@
       Limited information may temporarily remain in encrypted backups until
       those backups are replaced according to the service provider’s normal
       retention cycle.
+    </p>
+
+    <p>
+      Active Live Walk state and saved walk summaries are stored locally for
+      the active guest or signed-in account until the walk or summary is
+      deleted, the applicable account data is cleared, or the app is removed.
+      Temporary route points and exact coordinates are never persisted.
+      Step-diagnostic records are limited to the latest 500 local entries and
+      leave the device only if you deliberately copy and share them.
     </p>
 
     <h2>7. Account and Data Deletion</h2>
