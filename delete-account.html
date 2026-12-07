@@ -11,212 +11,23 @@
     content="Instructions for permanently deleting your StrideSense account and associated data."
   >
 
-  <style>
-    :root {
-      --background: #080b14;
-      --card: #111827;
-      --card-light: #182235;
-      --text: #f8fafc;
-      --muted: #aab3c5;
-      --green: #c7ff38;
-      --cyan: #25dff5;
-      --red: #ff5f70;
-      --border: rgba(255, 255, 255, 0.10);
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      background:
-        radial-gradient(circle at top left, rgba(37, 223, 245, 0.12), transparent 35%),
-        radial-gradient(circle at top right, rgba(199, 255, 56, 0.10), transparent 30%),
-        var(--background);
-      color: var(--text);
-      font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.7;
-    }
-
-    .container {
-      width: min(900px, calc(100% - 32px));
-      margin: 0 auto;
-      padding: 50px 0;
-    }
-
-    .hero {
-      padding: 48px;
-      background: linear-gradient(
-        135deg,
-        rgba(37, 223, 245, 0.12),
-        rgba(199, 255, 56, 0.08)
-      );
-      border: 1px solid var(--border);
-      border-radius: 28px;
-      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.35);
-    }
-
-    .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      color: var(--green);
-      font-size: 15px;
-      font-weight: bold;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-    }
-
-    h1 {
-      margin: 18px 0 14px;
-      font-size: clamp(36px, 7vw, 64px);
-      line-height: 1.08;
-    }
-
-    h2 {
-      margin-top: 0;
-      color: var(--green);
-      font-size: 27px;
-    }
-
-    h3 {
-      color: var(--cyan);
-    }
-
-    p {
-      color: var(--muted);
-    }
-
-    .important {
-      color: var(--text);
-      font-size: 18px;
-    }
-
-    .card {
-      margin-top: 24px;
-      padding: 32px;
-      background: rgba(17, 24, 39, 0.94);
-      border: 1px solid var(--border);
-      border-radius: 22px;
-    }
-
-    .warning {
-      border-left: 5px solid var(--red);
-    }
-
-    .steps {
-      padding-left: 0;
-      list-style: none;
-      counter-reset: deletion-step;
-    }
-
-    .steps li {
-      position: relative;
-      margin: 18px 0;
-      padding: 18px 18px 18px 64px;
-      background: var(--card-light);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      color: var(--muted);
-      counter-increment: deletion-step;
-    }
-
-    .steps li::before {
-      content: counter(deletion-step);
-      position: absolute;
-      left: 18px;
-      top: 17px;
-      width: 30px;
-      height: 30px;
-      display: grid;
-      place-items: center;
-      background: var(--green);
-      color: #07100a;
-      border-radius: 50%;
-      font-weight: bold;
-    }
-
-    ul {
-      color: var(--muted);
-    }
-
-    li {
-      margin: 10px 0;
-    }
-
-    .button {
-      display: inline-block;
-      margin-top: 14px;
-      padding: 15px 22px;
-      background: var(--green);
-      color: #07100a;
-      text-decoration: none;
-      font-weight: bold;
-      border-radius: 12px;
-      transition: transform 0.2s ease, opacity 0.2s ease;
-    }
-
-    .button:hover {
-      transform: translateY(-2px);
-      opacity: 0.92;
-    }
-
-    .secondary-button {
-      background: transparent;
-      color: var(--cyan);
-      border: 1px solid var(--cyan);
-      margin-left: 10px;
-    }
-
-    .email {
-      color: var(--cyan);
-      word-break: break-word;
-    }
-
-    .notice {
-      padding: 18px;
-      background: rgba(255, 95, 112, 0.08);
-      border: 1px solid rgba(255, 95, 112, 0.35);
-      border-radius: 14px;
-      color: #ffd5da;
-    }
-
-    footer {
-      padding: 38px 10px 10px;
-      text-align: center;
-      color: #7f899c;
-      font-size: 14px;
-    }
-
-    @media (max-width: 600px) {
-      .container {
-        width: min(100% - 20px, 900px);
-        padding: 20px 0;
-      }
-
-      .hero,
-      .card {
-        padding: 24px;
-      }
-
-      .secondary-button {
-        display: block;
-        width: fit-content;
-        margin-left: 0;
-      }
-    }
-  </style>
+  <meta name="theme-color" content="#081219">
+  <link rel="stylesheet" href="assets/site.css">
 </head>
 
-<body>
-  <main class="container" id="delete-account">
-
-    <section class="hero">
+<body id="top">
+  <a class="skip-link" href="#delete-account">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="./" aria-label="StrideSense privacy home"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><ellipse cx="10" cy="11" rx="4" ry="7" transform="rotate(-18 10 11)"/><ellipse cx="23" cy="16" rx="4" ry="7" transform="rotate(18 23 16)"/><circle cx="13" cy="23" r="3"/><circle cx="20" cy="28" r="3"/></svg><span>Stride<span class="accent">Sense</span></span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="./">Privacy policy</a>
+        <a href="delete-account.html" aria-current="page">Account deletion</a>
+      </nav>
+    </div>
+  </header>
+  <main class="page-shell" id="delete-account" tabindex="-1">
+    <section class="document-hero deletion-hero">
       <div class="brand">StrideSense Account Support</div>
 
       <h1>Delete Your StrideSense Account</h1>
@@ -243,9 +54,29 @@
         Request deletion by email
       </a>
     </section>
-
-    <section class="card warning">
-      <h2>Important</h2>
+    <div class="document-layout">
+      <aside class="contents">
+      <nav aria-label="On this page">
+        <h2 class="contents-title">On this page</h2>
+        <ol>
+          <li><a href="#important">Important</a></li>
+          <li><a href="#delete-in-app">Option 1: Delete your account inside StrideSense</a></li>
+          <li><a href="#email-request">Option 2: Request deletion without the app</a></li>
+          <li><a href="#data-deleted">Data deleted with your account</a></li>
+          <li><a href="#local-data">Data stored locally on your device</a></li>
+          <li><a href="#processing-time">Processing time</a></li>
+          <li><a href="#recovery">Can deleted data be recovered?</a></li>
+          <li><a href="#contact-support">Contact StrideSense</a></li>
+        </ol>
+      </nav>
+      <div class="contents-help">
+        <p>Questions about your data?</p>
+        <a href="#contact-support">Find contact details</a>
+      </div>
+    </aside>
+      <article class="document-body deletion-body" aria-label="Account deletion instructions">
+        <section class="card warning" id="important" aria-labelledby="important-title">
+      <h2 id="important-title">Important</h2>
 
       <div class="notice">
         Account deletion is permanent. After deletion is completed, your
@@ -253,8 +84,8 @@
       </div>
     </section>
 
-    <section class="card" id="delete-in-app">
-      <h2>Option 1: Delete your account inside StrideSense</h2>
+<section class="card" id="delete-in-app" aria-labelledby="delete-in-app-title">
+      <h2 id="delete-in-app-title">Option 1: Delete your account inside StrideSense</h2>
 
       <p>
         If you can still access the StrideSense application, use the built-in
@@ -278,8 +109,8 @@
       </p>
     </section>
 
-    <section class="card" id="email-request">
-      <h2>Option 2: Request deletion without the app</h2>
+<section class="card" id="email-request" aria-labelledby="email-request-title">
+      <h2 id="email-request-title">Option 2: Request deletion without the app</h2>
 
       <p>
         If you have uninstalled StrideSense, lost access to the app, or cannot
@@ -325,8 +156,8 @@
       </p>
     </section>
 
-    <section class="card">
-      <h2>Data deleted with your account</h2>
+<section class="card" id="data-deleted" aria-labelledby="data-deleted-title">
+      <h2 id="data-deleted-title">Data deleted with your account</h2>
 
       <p>
         When your verified StrideSense account is deleted, the following
@@ -346,8 +177,8 @@
       </ul>
     </section>
 
-    <section class="card">
-      <h2>Data stored locally on your device</h2>
+<section class="card" id="local-data" aria-labelledby="local-data-title">
+      <h2 id="local-data-title">Data stored locally on your device</h2>
 
       <p>
         StrideSense may store fitness information locally on your device to
@@ -366,8 +197,8 @@
       </p>
     </section>
 
-    <section class="card">
-      <h2>Processing time</h2>
+<section class="card" id="processing-time" aria-labelledby="processing-time-title">
+      <h2 id="processing-time-title">Processing time</h2>
 
       <p>
         In-app account deletion is normally processed immediately after
@@ -381,8 +212,8 @@
       </p>
     </section>
 
-    <section class="card">
-      <h2>Can deleted data be recovered?</h2>
+<section class="card" id="recovery" aria-labelledby="recovery-title">
+      <h2 id="recovery-title">Can deleted data be recovered?</h2>
 
       <p>
         No. Once account deletion has been completed, the deleted account and
@@ -395,8 +226,8 @@
       </p>
     </section>
 
-    <section class="card">
-      <h2>Contact StrideSense</h2>
+<section class="card" id="contact-support" aria-labelledby="contact-support-title">
+      <h2 id="contact-support-title">Contact StrideSense</h2>
 
       <p>
         If you have questions about account deletion, privacy, or your
@@ -412,9 +243,18 @@
         </a>
       </p>
     </section>
-
-    <footer>
-      <p>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div><span class="footer-brand">StrideSense</span><p class="footer-description">Privacy &amp; account support</p></div>
+      <nav aria-label="Footer navigation">
+        <a href="./">Privacy policy</a>
+        <a href="delete-account.html">Account deletion</a>
+        <a href="#delete-account">Back to top</a>
+      </nav>
+      <div class="original-footer"><p>
         StrideSense Account Deletion Page
       </p>
 
@@ -424,9 +264,8 @@
 
       <p>
         © 2026 StrideSense. All rights reserved.
-      </p>
-    </footer>
-
-  </main>
+      </p></div>
+    </div>
+  </footer>
 </body>
 </html>
