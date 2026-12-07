@@ -41,8 +41,10 @@ class SiteTests(unittest.TestCase):
     def test_original_content_and_links_preserved(self):
         for name in ("index.html", "delete-account.html"):
             with self.subTest(page=name):
-                old = Page(subprocess.check_output(
-                    ["git", "show", f"{BASELINE}:{name}"], cwd=ROOT, text=True))
+                original = subprocess.check_output(
+                    ["git", "show", f"{BASELINE}:{name}"], cwd=ROOT, text=True)
+                # Explicitly approved contact correction; all other prose stays intact.
+                old = Page(original.replace("siddarth.syal@gmail.com", "stridesense.support@gmail.com"))
                 new = Page((ROOT / name).read_text())
                 remaining = iter(new.blocks)
                 for block in old.blocks:
@@ -77,6 +79,12 @@ class SiteTests(unittest.TestCase):
         self.assertIn(":focus-visible", css)
         self.assertIn("prefers-reduced-motion", css)
         self.assertNotIn("@import", css)
+
+    def test_support_contact(self):
+        for name in ("index.html", "delete-account.html"):
+            html = (ROOT / name).read_text()
+            self.assertNotIn("siddarth.syal@gmail.com", html)
+            self.assertIn("mailto:stridesense.support@gmail.com", html)
 
 
 if __name__ == "__main__":
